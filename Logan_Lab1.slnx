@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Logan_Lab1/Logan_Lab1.vcxproj" />
+  <Project Path="Logan_Lab1/Logan_Lab1.vcxproj" Id="94f3fb3e-a376-4e72-a805-3edca3cd75db" />
 </Solution>
